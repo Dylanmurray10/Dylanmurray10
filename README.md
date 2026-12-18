@@ -1,8 +1,9 @@
-<h2> 👋 Hello! </h2>
-<p> I'm a 🖥 Information Systems Technician in CA, USA🇺🇸. </p>
-<ul>
- <li>💡 I’m interested in Web, ios, and Mac OS development.</li>
- <li>📝 I’m currently learning HTML and CSS and Swift.</li>
- <li>👨🏼‍💻 I’m not looking to collaborate on anything at the moment. But once I have more Development knowlage I will be collaberating on open source projects.</li>
- <li>⚡️ Fun fact I love to go overlanding and hiking in my free time.</li>
-</ul>
+### Hey, I'm Dylan 👋
+
+IT admin out of Phoenix, AZ. Most of my GitHub is private side projects, home-lab stuff, and automation scripts I build for fun.
+
+Lately I've been messing with:
+- **SectorLume** — an F1 telemetry & race analytics dashboard
+- **S&P 500 FVG Scanner** — a Python/React market scanner
+- **Tarkov Tracker** — a personal Escape from Tarkov companion app
+- Self-hosted networking and home-lab tooling
